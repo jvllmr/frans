@@ -39,6 +39,6 @@ jobs:
         run: pnpm install --frozen-lockfile
       - run: ./scripts/gen_version.sh
       - run: ./scripts/prebuild.sh
-      - uses: https://github.com/j178/prek-action@7b101f8338a08d2bd6fdb3625e4e7692428763a3 # v3.1.1
+      - uses: https://github.com/j178/prek-action@ffc18817213fd6a7359ef0c4a8f3bcbc1590bee2 # v3.1.2
         env:
           GH_TOKEN: ${{ secrets.GH_PAT }}
