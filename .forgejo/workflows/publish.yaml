@@ -47,7 +47,7 @@ jobs:
       - name: Create docker config
         run: mkdir -p /root/.docker/ && echo '{"auths":{}}' > /root/.docker/config.json
       - name: Log in to Codeberg registry
-        uses: https://github.com/redhat-actions/podman-login@4c93cb1ea36b10156ea541570dc69bc04dffe10e # v1.1.2
+        uses: https://github.com/redhat-actions/podman-login@7719287bc958425c28c9137c5c95a2c13dae854b # v2.0.1
         with:
           registry: codeberg.org/jvllmr
           username: jvllmr
