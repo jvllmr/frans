@@ -1,13 +1,13 @@
 module codeberg.org/jvllmr/frans
 
-go 1.27.4
+go 1.27.5
 
 require (
 	ariga.io/atlas v1.4.0
 	entgo.io/ent v0.14.6
 	github.com/coreos/go-oidc/v3 v3.22.0
 	github.com/gin-gonic/gin v1.12.0
-	github.com/go-playground/form/v4 v4.5.1
+	github.com/go-playground/form/v4 v4.5.2
 	github.com/go-sql-driver/mysql v1.11.0
 	github.com/google/uuid v1.6.0
 	github.com/jackc/pgx/v5 v5.13.0
@@ -34,7 +34,7 @@ require (
 	go.opentelemetry.io/otel/sdk/metric v1.48.0
 	go.opentelemetry.io/otel/trace v1.48.0
 	golang.org/x/oauth2 v0.38.0
-	google.golang.org/grpc v1.85.0
+	google.golang.org/grpc v1.86.0
 	modernc.org/sqlite v1.64.0
 )
 
