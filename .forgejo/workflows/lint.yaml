@@ -24,7 +24,7 @@ jobs:
       - name: Install Node.js
         uses: https://github.com/actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: 26.15.0
+          node-version: 26.15.1
           cache: "pnpm"
       - name: Setup go
         uses: https://github.com/actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
@@ -39,6 +39,6 @@ jobs:
         run: pnpm install --frozen-lockfile
       - run: ./scripts/gen_version.sh
       - run: ./scripts/prebuild.sh
-      - uses: https://github.com/j178/prek-action@ffc18817213fd6a7359ef0c4a8f3bcbc1590bee2 # v3.1.2
+      - uses: https://github.com/j178/prek-action@a823005f58e444f53aa44082571ac2cc45c38a87 # v3.1.3
         env:
           GH_TOKEN: ${{ secrets.GH_PAT }}
